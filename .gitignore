@@ -1,0 +1,9 @@
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Base de datos generada en ejecución
+data/feature_store.db
+
+# Archivos del sistema
+.DS_Store
